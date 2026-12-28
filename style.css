@@ -124,12 +124,26 @@ TYPOGRAPHY
         src: url("assets/fonts/young-serif/YoungSerif-Regular.ttf");
 }
 
+@font-face {
+        font-family:"Outfit";
+        src: url("assets/fonts/outfit/Outfit-VariableFont_wght.ttf");
+
+}
+
 h1 {
         margin:0;
         font-size:2.25rem;
         font-family: "Young Serif"; 
         
       }
+
+      h2 {
+          font-family: "Young Serif"; 
+      }
+
+.prep-heading {
+    font-family: "Outfit";
+}
 
 p {
         font-size:16px;
