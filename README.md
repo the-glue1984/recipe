@@ -10,7 +10,7 @@ Build a responsive recipe page that closely follows the provided design while ma
 
 ### Screenshot
 
-A screenshot of the completed project will be added here.
+![Completed Recipe Page](./screenshot.png)
 
 ### Links
 
