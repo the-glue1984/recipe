@@ -110,7 +110,11 @@ LAYOUT
 
 .list-color li::marker {
   color: hsl(14, 45%, 36%);
-   
+     
+}
+
+.list-color li {
+    margin-bottom: 8px;
 }
 
 ol li {
