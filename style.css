@@ -14,6 +14,8 @@ GLOBAL STYLES
 body {
 
         margin:0;
+        font-family: "Outfit", sans-serif;
+        background-color: hsl(30, 54%, 90%);
 
 }
 
@@ -109,8 +111,15 @@ LAYOUT
   color: #7a284e;
 }
 
+ol li {
+      margin-bottom: 8px;
+}
 
 
+hr {
+      border: none;
+      border-bottom: 1px solid #e3ddd7;
+}
 
 
 /*--------------------------------------------------
@@ -139,6 +148,7 @@ h1 {
 
       h2 {
           font-family: "Young Serif"; 
+          color: hsl(14,45%, 36%);
       }
 
 .prep-heading {
@@ -159,7 +169,7 @@ IMAGES
 ===================================================*/
 
 img {
-        border: 3px solid red;
+        
         display: block;
         width: 100%;
         max-width: 100%;
