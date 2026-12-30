@@ -76,7 +76,7 @@ LAYOUT
   background-color: #fff7fb; 
   padding: 28px;
   border-radius: 12px;
-  margin: 32px 0;
+  margin: 10px 0;
 }
 
 .prep-time h2 {
@@ -85,6 +85,7 @@ LAYOUT
   font-weight: 600;
   margin-top: 0;
   margin-bottom: 16px;
+  
 }
 
 .prep-time ul {
@@ -103,7 +104,7 @@ LAYOUT
   margin-bottom: 0;          
 }
 
-/* Colors the bullet dots to match the heading */
+
 .prep-time li::marker {
   color: #7a284e;
 }
@@ -126,6 +127,7 @@ hr {
       border: none;
       border-bottom: 1px solid #e3ddd7;
 }
+
 
 
 /*--------------------------------------------------
@@ -181,4 +183,19 @@ img {
         width: 100%;
         max-width: 100%;
         border-radius: 12px;
+        margin-bottom: 20px;
+}
+
+/*===================================================
+
+RESPONSIVE DESIGN
+
+=====================================================*/
+
+@media (max-width: 600px) {
+  .container {
+    padding: 20px;
+    width:100%;
+    border-radius:0;
+  }
 }
