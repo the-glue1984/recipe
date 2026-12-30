@@ -62,9 +62,11 @@ LAYOUT
   padding: 14px 0;          
 }
 
-.nutrition-table td:first-child {
+.nutrition-table th:first-child {
   padding-left: 32px;        
-  width: 50%;                
+  width: 50%;  
+  text-align: left;
+  font-weight: normal;              
 }
 
 .nutrition-table td:last-child {
